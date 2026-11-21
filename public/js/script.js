@@ -63,7 +63,7 @@ socket.on("task:updated", updateStatus);
 
 socket.on("task:completed",(data) => {
   showNotification(data.message)
-  console.log(data)
+  // console.log(data)
 
 })
 

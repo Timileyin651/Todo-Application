@@ -32,12 +32,12 @@ async function broadcastRoom(io, taskId) {
 
 function registerTaskSocket(io) {
   io.on("connection", (socket) => {
-    console.log(`Connected: ${socket.id}`);
+    // console.log(`Connected: ${socket.id}`);
 
     socket.join(`user:${socket.user.userId}`);
-    console.log("Joined rooms:", Array.from(socket.rooms));
-    console.log("JWT user ID:", socket.user.userId);
-    console.log(`User joined notification room: user:${socket.user.userId} `);
+    // console.log("Joined rooms:", Array.from(socket.rooms));
+    // console.log("JWT user ID:", socket.user.userId);
+    // console.log(`User joined notification room: user:${socket.user.userId} `);
 
     socket.on("task:join", async (payload, callback) => {
       try {
@@ -61,7 +61,7 @@ function registerTaskSocket(io) {
           });
         }
         socket.join(getSocketRoom(taskId));
-        console.log(`Socket ${socket.id} joined task:${taskId}`);
+        // console.log(`Socket ${socket.id} joined task:${taskId}`);
 
         return callback?.({
           success: true,

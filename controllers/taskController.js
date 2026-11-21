@@ -75,10 +75,10 @@ const updateTask = async (req, res) => {
       return res.status(404).send("Task not found");
     }
     if (status === "Completed") {
-      console.log("Step 1: Entered completed condition");
+    //   console.log("Step 1: Entered completed condition");
 
-      const room = `user:${req.user._id}`;
-      console.log("room", room);
+    //   const room = `user:${req.user._id}`;
+    //   console.log("room", room);
 
       const io = req.app.get("io");
 
@@ -93,7 +93,7 @@ const updateTask = async (req, res) => {
         `Congratulations! You completed "${compTask.title}"`,
       );
 
-      console.log("Step 4: Notification emitted");
+    //   console.log("Step 4: Notification emitted");
     }
     res.redirect("/tasks");
   } catch (error) {
