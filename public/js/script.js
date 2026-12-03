@@ -11,7 +11,7 @@ const taskId = formCard?.dataset.taskId;
 const taskCards = document.querySelectorAll(".task-card");
 
 function updateStatus(data) {
-  console.log("Task update event received", data);
+  // console.log("Task update event received", data);
   if (!data || !data.id || !data.status) return;
 
   //find the corresponding task on index.ejs
@@ -49,7 +49,7 @@ socket.on("connect", () => {
   console.log("Connected", socket.id);
   //individual edit page
   if (taskId) {
-    console.log("Joining task room:", taskId);
+    // console.log("Joining task room:", taskId);
     socket.emit("task:join", { taskId });
   }
 

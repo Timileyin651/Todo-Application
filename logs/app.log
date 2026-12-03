@@ -275,3 +275,16 @@
 {"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-11-20T15:35:54.121Z"}
 {"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-11-20T15:36:04.348Z"}
 {"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-11-20T15:36:46.174Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-02T21:28:14.498Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-02T21:32:23.529Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:10:16.394Z"}
+{"level":"info","message":"[OverdueJob] Marked 1 task(s) as overdue","timestamp":"2026-12-03T18:13:04.170Z"}
+{"level":"info","message":"[OverdueJob] Marked 1 task(s) as overdue","timestamp":"2026-12-03T18:16:04.170Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:19:17.786Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:19:25.886Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:19:29.404Z"}
+{"level":"info","message":"[OverdueJob] Marked 1 task(s) as overdue","timestamp":"2026-12-03T18:21:03.674Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:21:21.259Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:21:47.099Z"}
+{"level":"info","message":"Connected to MongoDB successfully","timestamp":"2026-12-03T18:22:43.840Z"}
+{"level":"info","message":"[OverdueJob] Marked 1 task(s) as overdue","timestamp":"2026-12-03T18:25:04.532Z"}

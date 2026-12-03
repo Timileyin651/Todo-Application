@@ -23,7 +23,7 @@ async function getTaskData(taskId) {
 
 async function broadcastRoom(io, taskId) {
   const taskData = await getTaskData(taskId);
-  console.log("Broadcasting task:", taskData);
+  // console.log("Broadcasting task:", taskData);
 
   if (taskData) {
     io.to(getSocketRoom(taskId)).emit("task:updated", taskData);

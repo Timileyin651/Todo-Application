@@ -15,7 +15,7 @@ async function markOverDueTasks(io) {
       status: "Pending",
       end_at: { $lte: new Date() },
     }).select("_id");
-    console.log(dueTasks);
+    // console.log(dueTasks);
 
     let updated = 0;
 
@@ -31,7 +31,7 @@ async function markOverDueTasks(io) {
       // Broadcast the updated task to connected clients
       try {
         if(io){
-            await broadcastRoom(io, task.id);
+            await broadcastRoom(io, task._id);
         }
 
       } catch (error) {
